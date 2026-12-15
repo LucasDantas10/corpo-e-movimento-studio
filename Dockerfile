@@ -1,4 +1,3 @@
-
 FROM node:22-alpine AS frontend
 
 WORKDIR /app
@@ -34,4 +33,4 @@ ENV PORT=10000
 
 EXPOSE 10000
 
-CMD ["sh", "-c", "php artisan migrate --force && apache2-foreground"]
+CMD ["sh", "-c", "php artisan migrate --seed --force && apache2-foreground"]
