@@ -24,7 +24,7 @@
         </div>
         <div class="form-group">
             <label class="form-label" for="telefone">Telefone</label>
-            <input class="field" id="telefone" name="telefone" type="text" required maxlength="20" value="{{ old('telefone', $aluno->telefone) }}" placeholder="(11) 99999-9999">
+            <input class="field" id="telefone" name="telefone" type="tel" required maxlength="15" inputmode="numeric" value="{{ old('telefone', $aluno->telefone) }}" placeholder="(11) 99999-9999">
             @error('telefone')<span class="error-text">{{ $message }}</span>@enderror
         </div>
         <div class="form-group full">
