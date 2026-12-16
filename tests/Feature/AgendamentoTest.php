@@ -24,7 +24,7 @@ class AgendamentoTest extends TestCase
         parent::setUp();
         Sanctum::actingAs(User::factory()->create());
         $this->aluno = Aluno::create(['nome' => 'Aluno Teste', 'cpf' => '111.444.777-35', 'telefone' => '(11) 98888-1111', 'objetivo' => 'Condicionamento']);
-        $this->instrutor = Instrutor::create(['nome' => 'Instrutor Teste', 'telefone' => '(11) 97777-1111', 'especialidade' => 'Pilates', 'ativo' => true]);
+        $this->instrutor = Instrutor::create(['nome' => 'Instrutor Teste', 'cpf' => '987.654.321-00', 'telefone' => '(11) 97777-1111', 'especialidade' => 'Pilates', 'ativo' => true]);
         $this->servico = Catalogo::create(['nome' => 'Pilates 50 min', 'descricao' => 'Sessão de Pilates', 'tipo' => 'servico', 'categoria' => 'Pilates', 'preco' => 100, 'duracao' => 50, 'ativo' => true]);
     }
 

@@ -25,7 +25,7 @@ class InstrutorFormRequest extends FormRequest
     {
         return [
             'nome' => ['required', 'string', 'max:255'],
-            'cpf' => ['nullable', 'string', 'max:14', Rule::unique('instrutores', 'cpf')->ignore($this->route('instrutor')?->id)],
+            'cpf' => ['required', 'string', 'max:14', Rule::unique('instrutores', 'cpf')->ignore($this->route('instrutor')?->id)],
             'telefone' => ['required', 'string', 'max:20'],
             'especialidade' => ['required', 'string', 'max:255'],
             'ativo' => ['boolean'],
@@ -41,6 +41,8 @@ class InstrutorFormRequest extends FormRequest
     {
         return [
             'nome.required' => 'O nome é obrigatório.',
+            'cpf.required' => 'O CPF é obrigatório.',
+            'cpf.unique' => 'Este CPF já está cadastrado.',
             'telefone.required' => 'O telefone é obrigatório.',
             'especialidade.required' => 'A especialidade é obrigatória.',
             'ativo.boolean' => 'O status deve ser um valor booleano.',

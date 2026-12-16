@@ -18,8 +18,7 @@
         </div>
         <div class="form-group">
             <label class="form-label" for="cpf">CPF</label>
-            <input class="field" id="cpf" name="cpf" maxlength="14" value="{{ old('cpf', $instrutor->cpf) }}">
-            <span class="form-help">Opcional</span>
+            <input class="field" id="cpf" name="cpf" required maxlength="14" inputmode="numeric" placeholder="000.000.000-00" value="{{ old('cpf', $instrutor->cpf) }}">
             @error('cpf')<span class="error-text">{{ $message }}</span>@enderror
         </div>
         <div class="form-group">

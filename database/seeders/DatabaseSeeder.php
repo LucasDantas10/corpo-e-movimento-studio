@@ -27,10 +27,10 @@ class DatabaseSeeder extends Seeder
         );
 
         $instrutores = [
-            ['nome' => 'Maria Silva', 'telefone' => '(11) 98765-4321', 'especialidade' => 'Pilates', 'ativo' => true],
-            ['nome' => 'João Santos', 'telefone' => '(11) 97654-3210', 'especialidade' => 'Personal Trainer', 'ativo' => true],
-            ['nome' => 'Ana Costa', 'telefone' => '(11) 96543-2109', 'especialidade' => 'Treinamento Funcional', 'ativo' => true],
-            ['nome' => 'Carlos Lima', 'telefone' => '(11) 95432-1098', 'especialidade' => 'Pilates', 'ativo' => false],
+            ['nome' => 'Maria Silva', 'cpf' => '123.456.789-01', 'telefone' => '(11) 98765-4321', 'especialidade' => 'Pilates', 'ativo' => true],
+            ['nome' => 'João Santos', 'cpf' => '234.567.890-12', 'telefone' => '(11) 97654-3210', 'especialidade' => 'Personal Trainer', 'ativo' => true],
+            ['nome' => 'Ana Costa', 'cpf' => '345.678.901-23', 'telefone' => '(11) 96543-2109', 'especialidade' => 'Treinamento Funcional', 'ativo' => true],
+            ['nome' => 'Carlos Lima', 'cpf' => '456.789.012-34', 'telefone' => '(11) 95432-1098', 'especialidade' => 'Pilates', 'ativo' => false],
         ];
         foreach ($instrutores as $dados) Instrutor::updateOrCreate(['nome' => $dados['nome']], $dados);
 

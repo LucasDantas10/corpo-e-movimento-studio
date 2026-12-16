@@ -10,7 +10,7 @@ class InstrutorFactory extends Factory
     {
         return [
             'nome' => fake()->name(),
-            'cpf' => null,
+            'cpf' => fake()->unique()->numerify('###.###.###-##'),
             'telefone' => fake()->numerify('(##) 9####-####'),
             'especialidade' => fake()->randomElement(['Pilates', 'Personal Trainer', 'Treinamento Funcional']),
             'ativo' => true,
